@@ -1,6 +1,6 @@
 ﻿# 💼 Job Portal
 
-A Job Portal web application built using **Java, Spring Boot, Spring MVC, Hibernate, MySQL, Thymeleaf, and Bootstrap**. It enables users to search and apply for jobs, while administrators can manage job postings efficiently.
+A Job Portal web application built using **Java, Spring Boot, Spring MVC, Hibernate, MySQL, and Bootstrap**. It enables users to search and apply for jobs, while administrators can manage job postings efficiently.
 
 ## 🚀 Features
 
@@ -19,17 +19,10 @@ A Job Portal web application built using **Java, Spring Boot, Spring MVC, Hibern
 - Spring Data JPA
 - Hibernate
 - MySQL
-- Thymeleaf
 - Bootstrap
 - Maven
 
 ## ▶️ Run the Project
-
-```bash
-git clone https://github.com/979480/Job_Portal.git
-cd Job_Portal
-mvn spring-boot:run
-```
 
 Visit: `http://localhost:8080`
 
